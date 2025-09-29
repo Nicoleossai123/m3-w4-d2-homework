@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+body input {
+  padding: 10px;
+  margin-right: 10px;
+}
+body button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+body #resultsContainer {
+  margin-top: 20px;
+}
+body #resultsContainer ul {
+  list-style: none;
+  padding: 0;
+}
+body #resultsContainer ul li {
+  background: #f0f0f0;
+  margin-bottom: 5px;
+  padding: 10px;
+}
+
+/*# sourceMappingURL=style.css.map */
